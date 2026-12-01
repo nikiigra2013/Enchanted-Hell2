@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "demontotem",
+  "version": "1.0.0",
+  "name": "Demon Totem",
+  "description": "Зачарование ада для мечей и булавы.",
+  "authors": ["Author"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.demontotem.HellEnchant"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
